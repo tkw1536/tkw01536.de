@@ -6,11 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview",
-    "deploy": "yarn build && gh-pages --dist dist --no-history --dotfiles"
+    "preview": "vite preview"
   },
   "devDependencies": {
-    "gh-pages": "^6.3.0",
     "vite": "^6.4.1"
   },
   "dependencies": {},
